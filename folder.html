@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NRI University Folder</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: white;
+    color: #10264f;
+}
+
+header {
+    background: #10264f;
+    color: white;
+    padding: 20px 4%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ff851b;
+}
+
+nav {
+    padding: 18px;
+    display: flex;
+    gap: 35px;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+nav a {
+    text-decoration: none;
+    color: #10264f;
+    font-weight: bold;
+}
+
+.product-page {
+    display: flex;
+    gap: 35px;
+    padding: 35px 5%;
+    align-items: center;
+}
+
+.product-image {
+    flex: 1;
+    background: #f5f5f5;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.product-image img {
+    width: 100%;
+    height: 500px;
+    object-fit: contain;
+}
+
+.product-details {
+    flex: 1;
+}
+
+.product-details h1 {
+    font-size: 35px;
+    margin: 20px 0;
+}
+
+.product-details p {
+    font-size: 17px;
+    margin: 15px 0;
+    line-height: 1.6;
+}
+
+.rating {
+    color: #ff851b;
+    font-weight: bold;
+}
+
+.price {
+    font-size: 35px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.old-price {
+    font-size: 20px;
+    color: gray;
+    text-decoration: line-through;
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    background: #f0f2fa;
+    padding: 20px 10px;
+    border-radius: 12px;
+    margin: 25px 0;
+    text-align: center;
+    gap: 10px;
+}
+
+.quantity {
+    margin: 20px 0;
+}
+
+.quantity button {
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+.quantity span {
+    padding: 10px 20px;
+}
+
+.actions {
+    display: flex;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.actions button {
+    flex: 1;
+    padding: 17px;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.add {
+    background: #ff851b;
+    color: white;
+    border: none;
+}
+
+.buy {
+    background: white;
+    color: #10264f;
+    border: 2px solid #10264f;
+}
+
+.benefits {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    font-size: 14px;
+    gap: 10px;
+}
+
+.description {
+    margin: 30px 5%;
+    padding: 25px;
+    background: #fff4e8;
+    border-radius: 12px;
+}
+
+footer {
+    background: #10264f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+@media(max-width: 750px) {
+    .product-page {
+        flex-direction: column;
+    }
+
+    .product-image img {
+        height: 350px;
+    }
+
+    .product-details h1 {
+        font-size: 27px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="logo.jpeg" alt="Bookstore">
+        <span>Bookstore</span>
+    </div>
+    <div>👤 Login / Signup &nbsp; 🛒 Cart</div>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="index.html#categories">Categories</a>
+    <a href="index.html#books">Books</a>
+    <a href="index.html#essentials">College Essentials</a>
+    <a href="index.html#offers">Offers 🔥</a>
+</nav>
+
+<div class="product-page">
+
+    <div class="product-image">
+        <img src="folder.jpeg" alt="NRI University Folder">
+    </div>
+
+    <div class="product-details">
+
+        <p>Home > College Essentials > Folders</p>
+
+        <h1>NRI University Folder Set</h1>
+
+        <p>
+            Premium Quality College Folder with Certificate
+            and Index Pages – Durable, Stylish and Perfect for Students.
+        </p>
+
+        <p class="rating">⭐ 4.8 (Student Reviews) | 🛡 Trusted by NRI Students</p>
+
+        <div class="price">
+            ₹79 <span class="old-price">₹99</span>
+        </div>
+
+        <p>Inclusive of all taxes</p>
+
+        <div class="features">
+            <div>🛡<br>Premium<br>Quality</div>
+            <div>🪶<br>Lightweight<br>& Durable</div>
+            <div>🎓<br>Official<br>NRI Design</div>
+            <div>👍<br>Perfect for<br>Students</div>
+        </div>
+
+        <div class="quantity">
+            Quantity:
+            <button onclick="changeQuantity(-1)">−</button>
+            <span id="qty">1</span>
+            <button onclick="changeQuantity(1)">+</button>
+        </div>
+
+        <div class="actions">
+            <button class="add" onclick="addToCart()">
+                🛒 Add to Cart
+            </button>
+
+            <button class="buy" onclick="buyNow()">
+                ⚡ Buy Now
+            </button>
+        </div>
+
+        <div class="benefits">
+            <span>🚚 Fast Delivery</span>
+            <span>🔄 Easy Returns</span>
+            <span>🛡 Secure Payments</span>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="description">
+    <h2>Key Features</h2>
+    <p>✔ Includes Certificate and Index Pages</p>
+    <p>✔ Premium Quality University Folder</p>
+    <p>✔ Stylish NRI University Design</p>
+    <p>✔ Perfect for College Students</p>
+</div>
+
+<footer>
+    <h2>NRI Student Book Store</h2>
+    <p>DR RVR NRI INSTITUTE OF TECHNOLOGY</p>
+    <p>(DEEMED TO BE UNIVERSITY)</p>
+    <p>© 2026 NRI Student Book Store</p>
+</footer>
+
+<script>
+let quantity = 1;
+
+function changeQuantity(value) {
+    quantity += value;
+
+    if (quantity < 1) {
+        quantity = 1;
+    }
+
+    document.getElementById("qty").innerText = quantity;
+}
+
+function addToCart() {
+    alert(quantity + " Folder(s) added to cart!");
+}
+
+function buyNow() {
+    alert("You selected " + quantity + " Folder(s).");
+}
+</script>
+
+</body>
+</html>
